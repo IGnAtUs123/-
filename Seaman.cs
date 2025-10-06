@@ -7,5 +7,10 @@ namespace Lab
     {
         public string Name { get; set; }
         public double Experience { get; set; }
+        public Seaman(string name, int experience)
+        {
+            Name = name;
+            Experience = experience;
+        }
     }
 }

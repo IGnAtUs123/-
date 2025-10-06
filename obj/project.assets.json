@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/ignatholodnak/Downloads/Lab/Lab/Lab.csproj",
+      "projectUniqueName": "/Users/ignatholodnak/Desktop/-/Lab.csproj",
       "projectName": "Lab",
-      "projectPath": "/Users/ignatholodnak/Downloads/Lab/Lab/Lab.csproj",
+      "projectPath": "/Users/ignatholodnak/Desktop/-/Lab.csproj",
       "packagesPath": "/Users/ignatholodnak/.nuget/packages/",
-      "outputPath": "/Users/ignatholodnak/Downloads/Lab/Lab/obj/",
+      "outputPath": "/Users/ignatholodnak/Desktop/-/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/ignatholodnak/.nuget/NuGet/NuGet.Config"
